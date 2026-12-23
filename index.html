@@ -273,41 +273,86 @@
       margin-top: 25px;
     }
 
-    input,
-    select,
-    textarea {
-      width: 100%;
-      padding: 15px;
-      background: #080808;
-      color: white;
-      border: 1px solid #625124;
-      border-radius: 5px;
-nav {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 18px;
-  padding: 20px 12px;
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 15px;
   background: #080808;
-  border-bottom: 1px solid #51431d;
+  color: white;
+  border: 1px solid #625124;
+  border-radius: 5px;
+  font-size: 15px;
 }
 
-nav a {
-  color: #ffffff;
-  font-size: 13px;
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+form button {
+  padding: 16px;
+  background: var(--gold);
+  color: #080808;
+  border: none;
+  border-radius: 5px;
   font-weight: bold;
-  letter-spacing: 1px;
-  padding: 8px 4px;
-  transition: 0.3s ease;
+  font-size: 15px;
+  cursor: pointer;
 }
 
-nav a:hover {
+form button:hover {
+  background: white;
+}
+
+.privacy {
+  background: #101010;
+}
+
+.privacy .card {
+  max-width: 800px;
+}
+
+.back-to-top {
+  display: block;
+  width: fit-content;
+  margin: 30px auto;
+  background: var(--gold);
+  color: #080808;
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-weight: bold;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  background: #050505;
+  border-top: 2px solid var(--gold);
+  padding: 40px 20px;
+}
+
+footer h2 {
   color: var(--gold);
-  border-bottom: 2px solid var(--gold);
+  font-size: 32px;
+  letter-spacing: 4px;
+}
+
+footer p {
+  color: #999999;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+footer .button {
+  margin-top: 20px;
 }
 
 @media (max-width: 600px) {
+  header {
+    padding: 15px;
+  }
+
   nav {
     gap: 12px;
     padding: 16px 8px;
@@ -316,16 +361,16 @@ nav a:hover {
   nav a {
     font-size: 11px;
   }
-      }
-      .hero {
-        padding: 80px 18px;
-      }
 
-      section {
-        padding: 55px 20px;
-      }
-    }
-    .back-to-top {
+  .hero {
+    padding: 80px 18px;
+  }
+
+  section {
+    padding: 55px 20px;
+  }
+}
+.back-to-top {
   display: block;
   width: fit-content;
   margin: 30px auto;
@@ -335,7 +380,8 @@ nav a:hover {
   border-radius: 7px;
   font-weight: bold;
   text-align: center;
-      }
+    }
+    
   </style>
 </head>
 
