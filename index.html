@@ -282,84 +282,41 @@
       color: white;
       border: 1px solid #625124;
       border-radius: 5px;
-      font-size: 15px;
-    }
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 20px 12px;
+  background: #080808;
+  border-bottom: 1px solid #51431d;
+}
 
-    textarea {
-      min-height: 120px;
-      resize: vertical;
-    }
+nav a {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 8px 4px;
+  transition: 0.3s ease;
+}
 
-    form button {
-      padding: 16px;
-      background: var(--gold);
-      color: #080808;
-      border: none;
-      border-radius: 5px;
-      font-weight: bold;
-      font-size: 15px;
-      cursor: pointer;
-    }
+nav a:hover {
+  color: var(--gold);
+  border-bottom: 2px solid var(--gold);
+}
 
-    form button:hover {
-      background: white;
-    }
+@media (max-width: 600px) {
+  nav {
+    gap: 12px;
+    padding: 16px 8px;
+  }
 
-    .privacy {
-      background: #101010;
-    }
-
-    .privacy .card {
-      max-width: 800px;
-    }
-
-    .back-to-top {
-      display: block;
-      width: fit-content;
-      margin: 30px auto;
-      background: var(--gold);
-      color: #080808;
-      padding: 12px 22px;
-      border-radius: 7px;
-      font-weight: bold;
-    }
-
-    footer {
-      text-align: center;
-      background: #050505;
-      border-top: 2px solid var(--gold);
-      padding: 40px 20px;
-    }
-
-    footer h2 {
-      color: var(--gold);
-      font-size: 32px;
-      letter-spacing: 4px;
-    }
-
-    footer p {
-      color: #999999;
-      font-size: 13px;
-      margin-top: 10px;
-    }
-
-    footer .button {
-      margin-top: 20px;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        padding: 15px;
+  nav a {
+    font-size: 11px;
+  }
       }
-
-      nav {
-        gap: 12px;
-      }
-
-      nav a {
-        font-size: 11px;
-      }
-
       .hero {
         padding: 80px 18px;
       }
